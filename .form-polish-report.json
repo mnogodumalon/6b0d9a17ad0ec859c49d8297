@@ -1,0 +1,36 @@
+{
+  "entities": {
+    "Veranstaltungen": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "datum"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da nur ein Datum, Texte und eine Referenz ohne Mengen- oder Preisbezug vorhanden sind; die Reihenfolge-Zahl der Interaktion ergibt keine sinnvolle Berechnung."
+    },
+    "Interaktionen": {
+      "placeholders_set": 6,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es sich um Stammdaten mit Texten und einer Reihenfolge ohne numerische Berechnungskette handelt."
+    },
+    "Feedbacks": {
+      "placeholders_set": 5,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da das Formular nur Text, ein Eingangsdatum und eine Interaktionsauswahl enthält und keine Berechnung sinnvoll ist."
+    },
+    "Zusammenfassungen": {
+      "placeholders_set": 4,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es nur Text- und Datumsfelder gibt und die Reihenfolge der Interaktion keine Berechnung sinnvoll macht."
+    },
+    "Abschlussbewertungen": {
+      "placeholders_set": 6,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Feedback-Formular ohne numerische Felder oder Datumspaare, daher keine Formeln und keine sinnvollen Standardwerte."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "VeranstaltungenDialog.tsx": {
+    "aktive_interaktion": "Welche Interaktion?",
+    "titel": "z. B. Sommerfest 2026",
+    "datum": "Wann findet es statt?",
+    "ort": "z. B. Stadthalle Berlin",
+    "beschreibung": "Worum geht es?"
+  },
+  "InteraktionenDialog.tsx": {
+    "veranstaltung": "Welche Veranstaltung?",
+    "reihenfolge": "z. B. 1",
+    "frage": "Welche Frage soll gestellt werden?",
+    "erlaeuterung": "Kurze Erklärung zur Frage",
+    "vorprompt": "Anweisung vor der Frage",
+    "endprompt": "Anweisung nach der Antwort"
+  },
+  "FeedbacksDialog.tsx": {
+    "kuerzel": "z. B. MM-01",
+    "feedback_text": "Was möchtest du uns mitteilen?",
+    "absende_kennung": "z. B. FB-2026-001",
+    "eingang": "Wann ging es ein?",
+    "interaktion": "Welche Interaktion?"
+  },
+  "ZusammenfassungenDialog.tsx": {
+    "erstellt_am": "Wann wurde sie erstellt?",
+    "zusammenfassung_text": "Kontext für den Chatbot",
+    "ki_antwort": "Antwort der KI",
+    "interaktion": "Welche Interaktion?"
+  },
+  "AbschlussbewertungenDialog.tsx": {
+    "kuerzel": "z. B. AB12",
+    "besonders_toll": "Was hat dir gefallen?",
+    "verbesserung": "Was können wir besser machen?",
+    "referenzstatement": "Dein Statement für Referenzen",
+    "email": "z. B. name@beispiel.de",
+    "veranstaltung": "Welche Veranstaltung?"
+  }
+}

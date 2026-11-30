@@ -1,0 +1,39 @@
+{
+  "pages": {
+    "en": {
+      "+{0} weitere": "+{0} more",
+      "Aktiv": "Active",
+      "Aktive Interaktion": "Active interaction",
+      "Aktivieren und QR-Code": "Activate and QR code",
+      "Aktivieren und QR-Code zeigen": "Activate and show QR code",
+      "Alle Zusammenfassungen haben eine KI-Antwort.": "All summaries have an AI response.",
+      "Antwort eintragen": "Enter response",
+      "Bearbeiten": "Edit",
+      "Bei „{0}“ ist gerade keine Frage aktiv — als Erstes kommt „{1}“.": "No question is currently active for \"{0}\" — \"{1}\" comes first.",
+      "Der Ablauf „Interaktion aktivieren“ ist gerade nicht verfügbar.": "The \"Activate interaction\" flow is currently unavailable.",
+      "Eine Veranstaltung ist der Rahmen für deine Fragen, das Feedback und die Abschlussbewertung.": "An event is the framework for your questions, feedback, and final rating.",
+      "Erste Frage aktivieren": "Activate first question",
+      "Erste Veranstaltung anlegen": "Create first event",
+      "Feedbacks": "Feedback",
+      "Feedbacks zur aktiven Frage": "Feedback on active question",
+      "Für diese Veranstaltung gibt es noch keine Interaktion.": "There are no interactions for this event yet.",
+      "Interaktion aktiv — QR-Code geöffnet": "Interaction active — QR code opened",
+      "Interaktion hinzufügen": "Add interaction",
+      "Interaktionen": "Interactions",
+      "Interaktionen vorbereiten": "Prepare interactions",
+      "KI-Antwort fehlt noch": "AI response still missing",
+      "Lege deine erste Veranstaltung an und bereite die Fragen für den Abend vor.": "Create your first event and prepare the questions for the evening.",
+      "Neue Veranstaltung": "New event",
+      "Noch nichts zusammengefasst — klicke bei einer Interaktion auf Zusammenfassen.": "Nothing summarized yet — click Summarize on an interaction.",
+      "QR-Code für die Abschlussbewertung am Ende des Abends": "QR code for the final rating at the end of the evening",
+      "QR-Code zeigen": "Show QR code",
+      "Teilnehmende": "Participants",
+      "Zusammenfassen": "Summarize",
+      "Zusammenfassung vom {0}": "Summary from {0}",
+      "{0}: Bereite die erste Interaktion vor.": "{0}: Prepare the first interaction.",
+      "{0}: Gerade läuft „{1}“ — {2} bisher.": "{0}: \"{1}\" is currently running — {2} so far.",
+      "{0}: Noch keine Frage aktiv — starte mit „{1}“.": "{0}: No question active yet — start with \"{1}\"."
+    }
+  },
+  "v": 1
+}

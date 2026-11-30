@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "feedback",
+      "component": "designed/Feedback",
+      "title": "Feedback",
+      "endpoints": [
+        {
+          "entity": "veranstaltungen",
+          "op": "list",
+          "fields": [
+            "titel",
+            "aktive_interaktion"
+          ]
+        },
+        {
+          "entity": "interaktionen",
+          "op": "list",
+          "fields": [
+            "veranstaltung",
+            "frage",
+            "erlaeuterung"
+          ]
+        },
+        {
+          "entity": "feedbacks",
+          "op": "create",
+          "fields": [
+            "kuerzel",
+            "feedback_text",
+            "absende_kennung",
+            "interaktion"
+          ]
+        }
+      ],
+      "link_param": {
+        "name": "veranstaltung",
+        "entity": "veranstaltungen",
+        "label_field": "titel"
+      }
+    },
+    {
+      "slug": "abschlussbewertung",
+      "component": "designed/Abschlussbewertung",
+      "title": "Abschlussbewertung",
+      "endpoints": [
+        {
+          "entity": "veranstaltungen",
+          "op": "list",
+          "fields": [
+            "titel",
+            "datum",
+            "ort"
+          ]
+        },
+        {
+          "entity": "abschlussbewertungen",
+          "op": "create",
+          "fields": [
+            "kuerzel",
+            "besonders_toll",
+            "verbesserung",
+            "referenzstatement",
+            "email",
+            "einwilligung",
+            "veranstaltung"
+          ]
+        }
+      ],
+      "link_param": {
+        "name": "veranstaltung",
+        "entity": "veranstaltungen",
+        "label_field": "titel"
+      },
+      "door_per_record": true
+    }
+  ]
+}

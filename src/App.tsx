@@ -21,6 +21,9 @@ const AppMap = lazy(() => import('@/pages/AppMap'));
 const QrCodeView = lazy(() => import('@/pages/views/QrCodeView'));
 const ZusammenfassungView = lazy(() => import('@/pages/views/ZusammenfassungView'));
 // <custom:imports>
+const IntentInteraktionenVorbereitenPage = lazy(() => import('@/pages/intents/InteraktionenVorbereitenPage'));
+import { DashboardSkeleton } from '@/components/DashboardStates';
+const IntentInteraktionAktivierenPage = lazy(() => import('@/pages/intents/InteraktionAktivierenPage'));
 // </custom:imports>
 
 // a view outside the chrome never mounts <Layout>, whose effect sets the tab title —
@@ -122,6 +125,8 @@ export default function App() {
                 <Route path="verwaltung/oeffentliche-seiten" element={<PublicPagesAdmin />} />
                 <Route path="verwaltung/oeffentliche-seiten/:slug/felder" element={<PublicPageFields />} />
                 {/* <custom:routes> */}
+                <Route path="intents/interaktionen-vorbereiten" element={<Suspense fallback={<DashboardSkeleton />}><IntentInteraktionenVorbereitenPage /></Suspense>} />
+                <Route path="intents/interaktion-aktivieren" element={<Suspense fallback={<DashboardSkeleton />}><IntentInteraktionAktivierenPage /></Suspense>} />
                 {/* </custom:routes> */}
                 {/* An unknown hash (a bookmark from before a rebuild renamed the
                     flows, a mistyped link) must not be a blank page. */}
